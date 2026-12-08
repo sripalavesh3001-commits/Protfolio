@@ -1,0 +1,41 @@
+# Render Blueprint for the API. Secrets are marked `sync: false` and entered in the Render dashboard (never committed).
+services:
+  - type: web
+    name: portfolio-api
+    runtime: node
+    rootDir: server
+    plan: free
+    # Installs dev dependencies (prisma, tsx, typescript), builds, then applies pending database migrations.
+    buildCommand: npm install --include=dev && npm run build && npm run migrate:deploy
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATABASE_URL        # Render Postgres "Internal Database URL" (or Neon/Supabase)
+        sync: false
+      - key: JWT_SECRET          # >= 32 random characters
+        sync: false
+      - key: FRONTEND_URL        # e.g. https://your-site.vercel.app (comma-separate multiple origins)
+        sync: false
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
+      # ---- optional (see DEPLOYMENT.md) ----
+      - key: REDIS_URL           # only if you run more than one instance (shared rate limits)
+        sync: false
+      - key: EMAIL_PROVIDER      # none | resend | smtp
+        value: none
+      - key: EMAIL_FROM
+        sync: false
+      - key: NOTIFY_EMAIL
+        sync: false
+      - key: RESEND_API_KEY
+        sync: false
+      - key: MEDIA_CLEANUP_ENABLED   # true = automatically delete expired unused uploads
+        value: "false"

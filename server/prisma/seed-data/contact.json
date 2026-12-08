@@ -1,0 +1,26 @@
+{
+  "contactInfo": {
+    "email": "",
+    "phone": "",
+    "location": "Kallidaikurichi, Tirunelveli, Tamil Nadu, India",
+    "availability": ""
+  },
+  "socialLinks": [
+    {
+      "id": "linkedin",
+      "platform": "linkedin",
+      "label": "LinkedIn",
+      "url": "",
+      "displayOrder": 1,
+      "published": true
+    },
+    {
+      "id": "github",
+      "platform": "github",
+      "label": "GitHub",
+      "url": "",
+      "displayOrder": 2,
+      "published": true
+    }
+  ]
+}

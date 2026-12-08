@@ -1,0 +1,586 @@
+[
+  {
+    "id": "urea-manufacturing",
+    "slug": "urea-manufacturing",
+    "title": "Urea Manufacturing Process",
+    "category": "Chemical Engineering",
+    "status": "sample",
+    "thumbnail": {
+      "alt": "Stylised urea molecule illustration",
+      "visual": "urea"
+    },
+    "overview": "Urea is one of the most widely used nitrogen fertilisers in the world, and it is produced industrially from ammonia and carbon dioxide at high pressure. This page explains the manufacturing route using the Montecatini Solution Recycle process as the reference, covering the main stages, reactions, equipment, and the basic material and energy balance ideas behind the process.",
+    "facts": [
+      {
+        "label": "Reference process",
+        "value": "Montecatini Solution Recycle"
+      },
+      {
+        "label": "Raw materials",
+        "value": "Ammonia and Carbon Dioxide"
+      },
+      {
+        "label": "Product",
+        "value": "Urea (prilled or granular)"
+      }
+    ],
+    "notice": "Sample entry: this page is an explanatory draft. Detailed project content will be updated later. Operating values are typical literature ranges, not plant data.",
+    "displayOrder": 1,
+    "sections": [
+      {
+        "id": "problem",
+        "heading": "Problem Statement",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Growing food demand requires a steady supply of nitrogen fertiliser. Producing urea efficiently is challenging because the reaction is equilibrium-limited, so only part of the feed converts in a single pass. The reacting mixture is also highly corrosive, and the unreacted ammonia and carbon dioxide must be separated and returned to the reactor rather than wasted."
+          }
+        ]
+      },
+      {
+        "id": "objectives",
+        "heading": "Objectives",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Understand the chemistry and operating conditions of urea synthesis.",
+              "Describe the stages of the Montecatini Solution Recycle process and their purpose.",
+              "Identify the major equipment and its role in the plant.",
+              "Apply basic material balance and energy balance concepts to the process."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reactions",
+        "heading": "Chemical Reactions",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Urea is formed in two connected equilibrium reactions. Ammonia and carbon dioxide first combine to form ammonium carbamate, which then loses water to give urea. A small side reaction forms biuret, an unwanted impurity."
+          },
+          {
+            "type": "equations",
+            "items": [
+              {
+                "label": "Carbamate formation",
+                "formula": "2NH₃ + CO₂ ⇌ NH₂COONH₄",
+                "note": "Fast and strongly exothermic; favoured by high pressure."
+              },
+              {
+                "label": "Dehydration to urea",
+                "formula": "NH₂COONH₄ ⇌ NH₂CONH₂ + H₂O",
+                "note": "Slower and mildly endothermic; this is the limiting step and is equilibrium-limited."
+              },
+              {
+                "label": "Overall reaction",
+                "formula": "2NH₃ + CO₂ ⇌ NH₂CONH₂ + H₂O",
+                "note": "Overall exothermic."
+              },
+              {
+                "label": "Side reaction (biuret)",
+                "formula": "2NH₂CONH₂ → NH₂CONHCONH₂ + NH₃",
+                "note": "Undesirable; kept low by limiting residence time and temperature in the hot sections."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Industrial synthesis typically operates at roughly 180–200 °C and about 140–250 bar, with ammonia fed in excess of the 2:1 stoichiometric ratio to push the equilibrium towards urea and to limit corrosion and biuret formation."
+          }
+        ]
+      },
+      {
+        "id": "process-flow",
+        "heading": "Process Flow",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In a solution recycle process, unconverted ammonia and carbon dioxide are recovered in stages and returned to the reactor as an aqueous carbamate solution."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Feed preparation and compression",
+                "text": "Carbon dioxide is compressed and liquid ammonia is pumped to the synthesis pressure."
+              },
+              {
+                "title": "Urea synthesis",
+                "text": "Ammonia, carbon dioxide, and recycled carbamate solution react in the high-pressure reactor to form a mixture of urea, water, carbamate, and excess ammonia."
+              },
+              {
+                "title": "Carbamate decomposition",
+                "text": "The reactor effluent is let down in pressure stages and heated, so the carbamate decomposes back into ammonia and carbon dioxide gases."
+              },
+              {
+                "title": "Absorption and recycle",
+                "text": "The released gases are absorbed in water or dilute solution, and the resulting carbamate solution is pumped back to the reactor."
+              },
+              {
+                "title": "Concentration",
+                "text": "The remaining urea solution is concentrated by vacuum evaporation to a molten urea of very high purity."
+              },
+              {
+                "title": "Finishing",
+                "text": "The melt is solidified into prills or granules, cooled, screened, and sent to storage."
+              },
+              {
+                "title": "Process condensate treatment",
+                "text": "Water containing traces of ammonia and urea is treated so that these can be recovered before the water is reused or discharged."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "equipment",
+        "heading": "Major Equipment",
+        "blocks": [
+          {
+            "type": "cards",
+            "items": [
+              {
+                "title": "CO₂ compressor and ammonia pump",
+                "text": "Raise the feeds to the high synthesis pressure."
+              },
+              {
+                "title": "Urea reactor",
+                "text": "High-pressure vessel, built with corrosion-resistant lining, where the synthesis reactions take place."
+              },
+              {
+                "title": "Decomposers (high and low pressure)",
+                "text": "Heated vessels where carbamate is broken down into ammonia and carbon dioxide."
+              },
+              {
+                "title": "Absorbers and carbamate condensers",
+                "text": "Recover the released gases as carbamate solution and remove heat."
+              },
+              {
+                "title": "Carbamate recycle pump",
+                "text": "Returns the recovered solution to the reactor."
+              },
+              {
+                "title": "Vacuum evaporators",
+                "text": "Remove water to concentrate the urea solution into a melt."
+              },
+              {
+                "title": "Prilling tower or granulator",
+                "text": "Forms the final solid product from the melt."
+              },
+              {
+                "title": "Condensate treatment unit",
+                "text": "Recovers ammonia and urea from process water."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "material-balance",
+        "heading": "Material Balance",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The overall stoichiometry gives the theoretical requirement of raw materials. Because the loop recycles unreacted feed, the plant overall approaches this limit, while real consumption is slightly higher because of losses and side reactions."
+          },
+          {
+            "type": "table",
+            "caption": "Theoretical basis: 1000 kg of urea produced",
+            "headers": [
+              "Component",
+              "Mole ratio",
+              "Mass (kg)"
+            ],
+            "rows": [
+              [
+                "Ammonia (NH₃), consumed",
+                "2",
+                "≈ 567"
+              ],
+              [
+                "Carbon dioxide (CO₂), consumed",
+                "1",
+                "≈ 733"
+              ],
+              [
+                "Urea (CH₄N₂O), produced",
+                "1",
+                "1000"
+              ],
+              [
+                "Water (H₂O), produced",
+                "1",
+                "≈ 300"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Conversion per pass in the reactor is only partial (CO₂ conversion is commonly in the range of about 60–70%), so the recycle loop is central to the balance: unreacted material leaving the reactor must be recovered and returned for the plant to achieve a high overall yield."
+          }
+        ]
+      },
+      {
+        "id": "energy-balance",
+        "heading": "Energy Balance",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Carbamate formation releases a large amount of heat, which can be recovered, for example to generate low-pressure steam.",
+              "Urea formation by dehydration absorbs some heat, so the reactor needs a balanced heat input.",
+              "Decomposition of carbamate and evaporation of water require steam and make up much of the heating duty.",
+              "Compressing carbon dioxide and pumping ammonia and carbamate solution require significant mechanical power.",
+              "Heat integration between hot and cold streams reduces overall steam consumption."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "applications",
+        "heading": "Applications",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Nitrogen fertiliser for agriculture.",
+              "Raw material for urea-formaldehyde resins and other industrial chemicals.",
+              "Feed supplement for ruminant animals.",
+              "Diesel exhaust fluid used to reduce vehicle NOx emissions."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conclusion",
+        "heading": "Conclusion",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The Montecatini Solution Recycle process shows how a limited per-pass conversion can still lead to an efficient plant through staged decomposition and recycle of unreacted feed. Studying it brings together reaction equilibrium, heat integration, and material and energy balances, which are core ideas of process engineering."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "biothermo-strip",
+    "slug": "biothermo-strip",
+    "title": "BioThermo Strip — Biodegradable Thermochromic Cold-Chain Indicator",
+    "category": "Chemical Engineering / Sustainable Innovation",
+    "status": "sample",
+    "thumbnail": {
+      "alt": "Colour-changing indicator strip illustration",
+      "visual": "thermochromic"
+    },
+    "overview": "The BioThermo Strip is a concept for a low-cost, biodegradable temperature indicator for cold-chain applications. It is intended to change colour when a product has been exposed to temperatures outside its safe range, giving a simple visual warning without electronics and without leaving persistent plastic waste.",
+    "facts": [
+      {
+        "label": "Stage",
+        "value": "Concept (sample entry)"
+      },
+      {
+        "label": "Focus",
+        "value": "Cold-chain temperature monitoring"
+      },
+      {
+        "label": "Theme",
+        "value": "Biodegradable materials"
+      }
+    ],
+    "notice": "Concept stage: materials and methods on this page are indicative candidates, not confirmed or tested choices. No experimental results are claimed. Content will be updated later.",
+    "displayOrder": 2,
+    "sections": [
+      {
+        "id": "problem",
+        "heading": "Problem Statement",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Vaccines, medicines, and perishable foods must be kept within a defined temperature range from production to the end user. A break in the cold chain is often invisible, and a product can look unchanged even after unsafe exposure. Electronic data loggers solve this but add cost and electronic waste, and many simple indicators rely on non-biodegradable plastics."
+          }
+        ]
+      },
+      {
+        "id": "objectives",
+        "heading": "Objectives",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Define a simple, visible colour change that signals a temperature excursion.",
+              "Build the indicator from biodegradable and low-toxicity materials.",
+              "Keep the design low-cost and easy to attach to packaging.",
+              "Reduce waste compared with conventional plastic or electronic indicators."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "working-principle",
+        "heading": "Working Principle",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Thermochromic materials change colour in response to temperature. In the proposed indicator, a thermochromic component is held in a biodegradable matrix and is designed to change colour at a chosen threshold temperature. For monitoring purposes, a change that stays visible after the temperature returns to normal is preferred, so that an earlier excursion cannot go unnoticed."
+          },
+          {
+            "type": "note",
+            "text": "Whether the final design uses a reversible or irreversible colour change, and which threshold it targets, is yet to be decided."
+          }
+        ]
+      },
+      {
+        "id": "materials",
+        "heading": "Materials (Candidates)",
+        "blocks": [
+          {
+            "type": "cards",
+            "items": [
+              {
+                "title": "Biodegradable polymer matrix",
+                "text": "A film-forming biopolymer, such as a cellulose-, starch-, or chitosan-based material, to hold the indicator."
+              },
+              {
+                "title": "Thermochromic component",
+                "text": "A colour-changing system selected for a safe, low-toxicity profile and a suitable threshold temperature."
+              },
+              {
+                "title": "Plasticiser or additive",
+                "text": "A food-safe additive, such as glycerol, can improve film flexibility if needed."
+              },
+              {
+                "title": "Backing or protective layer",
+                "text": "A paper-based or similar biodegradable layer to support the strip and protect the indicator."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "preparation",
+        "heading": "Preparation Concept",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Prepare the matrix solution",
+                "text": "Dissolve the chosen biopolymer in a suitable solvent, usually water-based."
+              },
+              {
+                "title": "Add the thermochromic component",
+                "text": "Mix the colour-changing component uniformly into the solution."
+              },
+              {
+                "title": "Cast and dry",
+                "text": "Spread the mixture as a thin film and let it dry under controlled conditions."
+              },
+              {
+                "title": "Cut into strips",
+                "text": "Cut the dried film into strips of a convenient size."
+              },
+              {
+                "title": "Calibrate",
+                "text": "Compare the colour change against a reference thermometer at different temperatures to confirm the threshold."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "applications",
+        "heading": "Applications",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Vaccine and pharmaceutical packaging.",
+              "Dairy, seafood, and frozen food shipments.",
+              "Transport of other temperature-sensitive biological products.",
+              "Retail and household checks that a product has stayed cold."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sustainability",
+        "heading": "Sustainability",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Biodegradable materials reduce persistent plastic waste after use.",
+              "No battery or electronics, so there is no electronic waste.",
+              "Water-based preparation can avoid harsh solvents.",
+              "A low-cost indicator makes cold-chain checks accessible to small producers."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "outcomes",
+        "heading": "Expected Outcomes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If developed successfully, the strip would give a clear visual signal at a defined temperature, remain stable under normal storage, and break down after use. These are design goals for future work, not results that have been achieved."
+          }
+        ]
+      },
+      {
+        "id": "conclusion",
+        "heading": "Conclusion",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The BioThermo Strip combines thermochromic sensing with biodegradable materials to address a real need in cold-chain monitoring. Material selection, calibration, and testing are the next steps required to turn the concept into a working indicator."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "process-simulation",
+    "slug": "process-simulation",
+    "title": "Chemical Engineering Process Simulation",
+    "category": "Process Simulation",
+    "status": "preliminary",
+    "thumbnail": {
+      "alt": "Process flow diagram illustration",
+      "visual": "simulation"
+    },
+    "overview": "Process simulation uses software to build a mathematical model of a chemical plant, so that engineers can study how streams, equipment, and operating conditions behave before anything is built or changed. This preliminary page explains the general concept and workflow.",
+    "facts": [
+      {
+        "label": "Status",
+        "value": "Preliminary sample entry"
+      },
+      {
+        "label": "Focus",
+        "value": "Concept and workflow"
+      },
+      {
+        "label": "Tools",
+        "value": "Steady-state process simulators"
+      }
+    ],
+    "notice": "Preliminary: this is a general explanation, not a report of a completed simulation. No simulation results are claimed. The actual project details will be added later.",
+    "displayOrder": 3,
+    "sections": [
+      {
+        "id": "concept",
+        "heading": "Simulation Concept",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A process simulator represents a plant as a flowsheet of connected unit operations. Each unit is described by material and energy balances and thermodynamic relationships, and the software solves them together to predict flow rates, compositions, temperatures, pressures, and energy duties for every stream."
+          },
+          {
+            "type": "paragraph",
+            "text": "Because the model can be run repeatedly with different inputs, it lets an engineer explore process behaviour safely and quickly, compared with experimenting on real equipment."
+          }
+        ]
+      },
+      {
+        "id": "workflow",
+        "heading": "Simulation Workflow",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Define the components",
+                "text": "Select the chemical species present in the process."
+              },
+              {
+                "title": "Choose a thermodynamic model",
+                "text": "Pick a property package suited to the chemicals and operating conditions."
+              },
+              {
+                "title": "Build the flowsheet",
+                "text": "Place the unit operations and connect them with streams."
+              },
+              {
+                "title": "Specify feeds and equipment",
+                "text": "Enter feed conditions and equipment parameters such as pressure, temperature, or duty."
+              },
+              {
+                "title": "Run and check convergence",
+                "text": "Solve the model and confirm that the balances close."
+              },
+              {
+                "title": "Analyse and refine",
+                "text": "Review results, run sensitivity studies, and adjust the design or operating conditions."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "equipment",
+        "heading": "Equipment That Can Be Modelled",
+        "blocks": [
+          {
+            "type": "cards",
+            "items": [
+              {
+                "title": "Pumps and compressors",
+                "text": "Pressure changes and the power they need."
+              },
+              {
+                "title": "Heat exchangers, heaters, and coolers",
+                "text": "Heat duties and temperature profiles."
+              },
+              {
+                "title": "Separators and distillation columns",
+                "text": "Phase separation and product purity."
+              },
+              {
+                "title": "Reactors",
+                "text": "Conversion and product distribution under chosen conditions."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "applications",
+        "heading": "Engineering Applications",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Understanding how a process responds to changes in operating conditions.",
+              "Sizing and comparing equipment options during design.",
+              "Studying energy use and identifying heat integration opportunities.",
+              "Training and learning how industrial processes work."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "outcomes",
+        "heading": "Expected Outcomes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A completed simulation study would be expected to give stream data, equipment duties, and sensitivity trends for the chosen process. These outcomes will be described here once the actual project is defined."
+          }
+        ]
+      },
+      {
+        "id": "conclusion",
+        "heading": "Conclusion",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Process simulation is a core tool for understanding and improving chemical processes. This entry is a placeholder describing the approach, and it will be replaced with confirmed project work in a later update."
+          }
+        ]
+      }
+    ]
+  }
+]

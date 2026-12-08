@@ -1,0 +1,245 @@
+// Portfolio CMS schema. Files are stored in Cloudinary; only URLs + metadata live here.
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model AdminUser {
+  id           String    @id @default(cuid())
+  email        String    @unique
+  name         String    @default("Admin")
+  passwordHash String
+  lastLoginAt  DateTime?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+}
+
+model Skill {
+  id           String   @id @default(cuid())
+  slug         String   @unique
+  name         String
+  category     String
+  level        String
+  summary      String   @default("")
+  description  String   @default("")
+  icon         String   @default("software")
+  imageUrl     String?
+  imageAlt     String?
+  displayOrder Int      @default(0)
+  published    Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model Project {
+  id           String   @id @default(cuid())
+  slug         String   @unique
+  title        String
+  category     String
+  status       String   @default("sample")
+  thumbnailUrl String?
+  thumbnailAlt String   @default("")
+  images       Json     @default("[]")
+  visual       String   @default("simulation")
+  overview     String
+  facts        Json     @default("[]")
+  notice       String?
+  sections     Json     @default("[]")
+  displayOrder Int      @default(0)
+  published    Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model Experience {
+  id                String   @id @default(cuid())
+  slug              String   @unique
+  title             String
+  organization      String
+  category          String
+  type              String
+  role              String?
+  startDate         String?
+  endDate           String?
+  ongoing           Boolean  @default(false)
+  overview          String?
+  activities        String[] @default([])
+  technicalExposure String[] @default([])
+  learned           String[] @default([])
+  skillsDeveloped   String[] @default([])
+  keyLearnings      String[] @default([])
+  images            Json     @default("[]")
+  documents         Json     @default("[]")
+  status            String   @default("confirmed")
+  notice            String?
+  displayOrder      Int      @default(0)
+  published         Boolean  @default(true)
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+}
+
+model Certification {
+  id           String   @id @default(cuid())
+  slug         String   @unique
+  title        String
+  issuer       String
+  category     String
+  issueDate    String?
+  duration     String?
+  description  String?
+  overview     String?
+  topics       String[] @default([])
+  skills       String[] @default([])
+  imageUrl     String?
+  imageAlt     String?
+  images       Json     @default("[]")
+  fileUrl      String?
+  fileKind     String?
+  displayOrder Int      @default(0)
+  published    Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model Achievement {
+  id           String   @id @default(cuid())
+  slug         String   @unique
+  title        String
+  category     String
+  award        String?
+  event        String?
+  organizer    String?
+  date         String?
+  description  String?
+  overview     String?
+  challenge    String?
+  contribution String?
+  team         Json?
+  outcome      String?
+  images       Json     @default("[]")
+  documents    Json     @default("[]")
+  displayOrder Int      @default(0)
+  published    Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model ResumeVersion {
+  id          String   @id @default(cuid())
+  title       String
+  description String?
+  fileUrl     String
+  lastUpdated String?
+  isCurrent   Boolean  @default(false)
+  published   Boolean  @default(false)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model ContactInfo {
+  id           String   @id @default("main")
+  email        String   @default("")
+  phone        String   @default("")
+  location     String   @default("")
+  availability String   @default("")
+  updatedAt    DateTime @updatedAt
+}
+
+model SocialLink {
+  id           String   @id @default(cuid())
+  platform     String
+  label        String
+  url          String   @default("")
+  displayOrder Int      @default(0)
+  published    Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model ContactMessage {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  subject   String
+  message   String
+  read      Boolean  @default(false)
+  // Email notification outcome: none (not configured) | sent | failed
+  notifyStatus String   @default("none")
+  notifiedAt   DateTime?
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+}
+
+model SiteSetting {
+  key       String   @id
+  value     String
+  updatedAt DateTime @updatedAt
+}
+
+model MediaAsset {
+  id           String   @id @default(cuid())
+  publicId     String   @unique
+  url          String   @unique
+  resourceType String
+  format       String?
+  bytes        Int
+  mimeType     String
+  originalName String
+  folder       String
+  width        Int?
+  height       Int?
+  createdAt    DateTime @default(now())
+}
+
+model ActivityLog {
+  id        String   @id @default(cuid())
+  action    String
+  entity    String
+  entityId  String?
+  summary   String
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+}
+
+// ---- Phase 11: visitor analytics + exit feedback (anonymous: no IP / user-agent stored) ----
+model Visitor {
+  id          String       @id @default(cuid())
+  visitorKey  String       @unique // SHA-256 of the anonymous id kept in the visitor's browser
+  firstSeenAt DateTime     @default(now())
+  lastSeenAt  DateTime     @default(now())
+  visitCount  Int          @default(1) // number of separate visits (sessions)
+  visits      VisitEvent[]
+  feedback    ExitFeedback[]
+}
+
+model VisitEvent {
+  id          String   @id @default(cuid())
+  visitorId   String
+  visitor     Visitor  @relation(fields: [visitorId], references: [id], onDelete: Cascade)
+  day         String // YYYY-MM-DD in ANALYTICS_TIMEZONE
+  isReturning Boolean  @default(false)
+  createdAt   DateTime @default(now())
+
+  @@index([day])
+  @@index([visitorId, day])
+}
+
+model ExitFeedback {
+  id        String   @id @default(cuid())
+  number    Int      @unique @default(autoincrement()) // shown as "Visitor <number>"
+  visitorId String?
+  visitor   Visitor? @relation(fields: [visitorId], references: [id], onDelete: SetNull)
+  response  String // YES | NO
+  message   String?
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+  @@index([response, createdAt])
+  @@index([visitorId])
+}

@@ -1,0 +1,17 @@
+# dependencies & builds
+node_modules/
+dist/
+server/dist/
+# generated Prisma client (created by `prisma generate` on install)
+server/src/generated/
+# secrets: never commit
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+!server/.env.example
+# misc
+.DS_Store
+*.log
+.vercel/

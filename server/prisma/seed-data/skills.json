@@ -1,0 +1,12 @@
+[
+  {
+    "id": "aspen-hysys",
+    "name": "Aspen HYSYS",
+    "category": "Chemical Engineering Software",
+    "level": "Basic Knowledge",
+    "summary": "Basic familiarity with Aspen HYSYS for understanding chemical engineering process simulation and exploring process modelling concepts.",
+    "description": "A process simulation software used in chemical engineering to model and understand industrial process systems. I have basic familiarity with Aspen HYSYS and am continuing to develop my knowledge of its applications.",
+    "icon": "simulation",
+    "displayOrder": 1
+  }
+]

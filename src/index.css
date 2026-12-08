@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html { scroll-behavior: smooth; background: #171717; }
+body { @apply bg-charcoal text-white font-sans antialiased overflow-x-hidden; }
+::selection { background: #A31C1B; color: #fff; }
+:focus-visible { outline: 2px solid #A31C1B; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
