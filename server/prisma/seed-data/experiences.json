@@ -2,15 +2,108 @@
   {
     "id": "sakthi-sugars-training",
     "slug": "sakthi-sugars-training",
-    "title": "In-Plant Training at Sakthi Sugars",
-    "organization": "Sakthi Sugars",
+    "title": "In-Plant Training at Sakthi Sugars Limited",
+    "organization": "Sakthi Sugars Limited",
     "category": "professional",
     "type": "Industrial Training",
-    "role": "In-Plant Training",
-    "overview": "This is a preliminary entry for in-plant training at Sakthi Sugars. Further details have not been provided yet and will be added later.",
-    "status": "preliminary",
-    "notice": "Preliminary entry: only the organisation and the type of experience are confirmed. Other details are not provided yet.",
+    "role": "Chemical Engineering Trainee",
+    "startDate": "2026-07-06",
+    "endDate": "2026-07-11",
+    "ongoing": false,
+    "overview": "Completed a 6-day In-Plant Training programme at Sakthi Sugars Limited, Sakthinagar, Erode, Tamil Nadu, from 6 July 2026 to 11 July 2026, as part of the B.Tech Chemical Engineering curriculum at Kongu Engineering College. The training provided practical exposure to sugar manufacturing from sugarcane handling and preparation through juice extraction, clarification, evaporation, crystallization, centrifugation, quality control, and final sugar packing. It also introduced industrial unit operations, by-product utilization, cogeneration of power, and integration of process sections in a large-scale sugar manufacturing industry.",
+    "activities": [
+      "Observed sugarcane receiving, weighing, testing, and handling operations.",
+      "Studied sugarcane preparation using cane levellers, knives, and shredders.",
+      "Observed juice extraction using multiple three-roller milling units.",
+      "Learned about juice clarification using lime and sulphur dioxide.",
+      "Observed solid-liquid separation and press mud recovery.",
+      "Studied juice concentration using Multiple Effect Evaporators (MEE).",
+      "Observed vacuum pan boiling and sugar crystallization.",
+      "Learned about massecuite separation using basket centrifugals.",
+      "Observed sugar quality testing and laboratory analysis.",
+      "Studied sugar drying, grading, packing, and dispatch operations.",
+      "Gained exposure to bagasse utilization in cogeneration power plants."
+    ],
+    "technicalExposure": [
+      "Sugar Manufacturing Technology",
+      "Sugarcane Processing",
+      "Mechanical Size Reduction",
+      "Juice Extraction",
+      "Sulphitation Process",
+      "Juice Clarification",
+      "Solid-Liquid Separation",
+      "Multiple Effect Evaporation",
+      "Vacuum Pan Crystallization",
+      "Centrifugation",
+      "Sugar Quality Control",
+      "Cogeneration Power Generation",
+      "Industrial By-product Utilization"
+    ],
+    "learned": [
+      "Electronic Weighbridge",
+      "Cane Leveller",
+      "Cane Knives",
+      "Cane Shredder",
+      "Three-Roller Milling Tandem",
+      "Juice Screening System",
+      "Continuous Clarifier",
+      "Rotary Vacuum Filter",
+      "Multiple Effect Evaporator (MEE)",
+      "Vacuum Pan",
+      "Basket Centrifugal",
+      "Sugar Drying and Grading System",
+      "Automated Sugar Bagging System",
+      "Bagasse-Fired Boiler",
+      "Cogeneration Power Plant"
+    ],
+    "skillsDeveloped": [
+      "Industrial Process Understanding",
+      "Technical Observation",
+      "Knowledge of Chemical Engineering Unit Operations",
+      "Understanding of Industrial Equipment",
+      "Process Flow Understanding",
+      "Quality Control Awareness",
+      "Analytical and Technical Thinking",
+      "Practical Application of Theoretical Knowledge",
+      "Industrial Safety Awareness"
+    ],
+    "keyLearnings": [
+      "Understood the complete sugar manufacturing process from sugarcane to finished sugar.",
+      "Learned the importance of raw material handling and cane preparation.",
+      "Understood juice extraction through roller milling and imbibition.",
+      "Gained knowledge of juice clarification through the sulphitation process.",
+      "Understood the working principle of Multiple Effect Evaporators.",
+      "Learned about vacuum pan boiling and crystal formation.",
+      "Understood sugar separation through centrifugation.",
+      "Learned about quality monitoring using Brix, Pol, and purity measurements.",
+      "Understood the utilization of bagasse for steam and power generation.",
+      "Learned how bagasse, molasses, and press mud are used as sugar-industry by-products."
+    ],
+    "images": [
+      {
+        "src": "/recovered-media/experience/screenshot-2026-12-07-213330-7e8bec7f.png",
+        "alt": "Geo-tagged photograph of Sripalavesh at the Sakthi Sugars entrance in Aapakudal, Tamil Nadu.",
+        "caption": "In-plant training photograph, 6 July 2026"
+      },
+      {
+        "src": "/recovered-media/experience/sakthi-sugar-cfecc061.webp",
+        "alt": "Sakthi Sugars Limited factory entrance at Sakthinagar.",
+        "caption": "Sakthi Sugars factory entrance"
+      }
+    ],
+    "documents": [
+      {
+        "title": "In-Plant Training Report (11 pages)",
+        "url": "/recovered-media/experience/in-plant-training-report.pdf"
+      },
+      {
+        "title": "In-Plant Training Completion Certificate",
+        "url": "/recovered-media/experience/in-plant-training-certificate.pdf"
+      }
+    ],
+    "status": "confirmed",
     "displayOrder": 1,
-    "published": true
+    "published": true,
+    "refresh": true
   }
 ]

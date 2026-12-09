@@ -6,12 +6,14 @@ const slugRe = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 const slugOpt = z.union([z.string().trim().toLowerCase().regex(slugRe, 'Use lowercase letters, numbers and hyphens').max(80), z.literal('')]).optional()
 const dateStr = z.union([z.string().trim().regex(/^\d{4}-\d{2}(-\d{2})?$/, 'Use YYYY-MM or YYYY-MM-DD'), z.literal('')]).nullish().transform((v) => v || null)
 const httpUrl = z.string().trim().max(1000).refine((u) => { try { return /^https?:$/.test(new URL(u).protocol) } catch { return false } }, 'Must be a valid http(s) URL')
-const optUrl = z.union([httpUrl, z.literal('')]).nullish().transform((v) => v || null)
+const localRecoveredUrl = z.string().trim().max(1000).regex(/^\/recovered-media\/[A-Za-z0-9._/-]+$/, 'Use a recovered media path').refine((u) => !u.split('/').some((part) => part === '.' || part === '..'), 'Invalid recovered media path')
+const resourceUrl = z.union([httpUrl, localRecoveredUrl])
+const optUrl = z.union([resourceUrl, z.literal('')]).nullish().transform((v) => v || null)
 const lines = z.array(req(600)).max(60).default([])
 const order = z.coerce.number().int().min(0).max(100000).default(0)
 const published = z.boolean().default(true)
-const image = z.object({ src: httpUrl, alt: z.string().trim().max(200).default(''), caption: opt(300) })
-const doc = z.object({ title: req(150), url: httpUrl })
+const image = z.object({ src: resourceUrl, alt: z.string().trim().max(200).default(''), caption: opt(300) })
+const doc = z.object({ title: req(150), url: resourceUrl })
 
 export const skillSchema = z.object({
   slug: slugOpt, name: req(100), category: req(100),

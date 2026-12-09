@@ -1,1 +1,228 @@
-[]
+[
+  {
+    "id": "proof-of-concept-2026-third-prize",
+    "slug": "proof-of-concept-2026-third-prize",
+    "title": "Proof of Concept (POC) 2026 – Third Prize",
+    "issuer": "Kongu Engineering College – Department of Chemical Engineering",
+    "category": "Other Certifications",
+    "issueDate": "2026-08-08",
+    "duration": "One-day event",
+    "description": "Awarded Third Prize in Proof of Concept (POC) 2026, organized by the Institution's Innovation Council, Department of Chemical Engineering, Kongu Engineering College.",
+    "overview": "Received a Certificate of Appreciation for participating and securing Third Prize in Proof of Concept (POC) 2026, organized by the Institution's Innovation Council (IIC), Department of Chemical Engineering, Kongu Engineering College, on 8 August 2026.",
+    "topics": [
+      "Proof of Concept (POC)",
+      "Innovation and Concept Development"
+    ],
+    "skills": [
+      "Innovation and Problem Solving",
+      "Concept Development",
+      "Technical Presentation"
+    ],
+    "image": {
+      "src": "/recovered-media/certificates/screenshot-2026-12-08-173929-3b54515f.png",
+      "alt": "Proof of Concept 2026 Third Prize Certificate of Appreciation from Kongu Engineering College."
+    },
+    "file": {
+      "url": "/recovered-media/certificates/proof-of-concept-2026-20a6a0eb.pdf",
+      "kind": "pdf"
+    },
+    "displayOrder": 1,
+    "published": true,
+    "refresh": true
+  },
+  {
+    "id": "chemovista-2k26-hackathon-participation",
+    "slug": "chemovista-2k26-hackathon-participation",
+    "title": "CHEMOVISTA 2K26 – Hackathon Participation",
+    "issuer": "Chemical Engineering Association, Coimbatore Institute of Technology",
+    "category": "Hackathon",
+    "issueDate": "2026-09-26",
+    "duration": "2 Days",
+    "description": "Participated in CHEMOVISTA 2K26 Hackathon organized by the Chemical Engineering Association and Department of Chemical Engineering at Coimbatore Institute of Technology.",
+    "overview": "Received a Certificate of Participation for participating in CHEMOVISTA 2K26 Hackathon, organized by the Chemical Engineering Association and the Department of Chemical Engineering, Coimbatore Institute of Technology, on 25 and 26 September 2026.",
+    "topics": [
+      "Chemical Engineering Hackathon",
+      "Technical Innovation"
+    ],
+    "skills": [
+      "Problem Solving",
+      "Teamwork and Collaboration",
+      "Technical Thinking"
+    ],
+    "image": {
+      "src": "/recovered-media/certificates/screenshot-2026-12-08-180130-d616041a.png",
+      "alt": "CHEMOVISTA 2K26 Hackathon Certificate of Participation awarded to Sripalavesh M."
+    },
+    "file": {
+      "url": "/recovered-media/certificates/cit-chemovista-6b2b8f8c.pdf",
+      "kind": "pdf"
+    },
+    "displayOrder": 2,
+    "published": true,
+    "refresh": true
+  },
+  {
+    "id": "ideathon-2026-participation",
+    "slug": "ideathon-2026-participation",
+    "title": "IDEATHON 2026 – Participation",
+    "issuer": "Institution's Innovation Council (IIC), Kongu Engineering College",
+    "category": "Hackathon",
+    "issueDate": "2026-07-27",
+    "duration": "One-day event",
+    "description": "Participated in IDEATHON 2026 organized by the Institution's Innovation Council (IIC), Department of Chemical Engineering, Kongu Engineering College.",
+    "overview": "Received a Certificate of Participation for participating in IDEATHON 2026, organized by the Institution's Innovation Council (IIC), Department of Chemical Engineering, Kongu Engineering College, on 27 July 2026.",
+    "topics": [
+      "Ideation and Innovation",
+      "Concept Development"
+    ],
+    "skills": [
+      "Creative Thinking",
+      "Problem Solving",
+      "Innovation"
+    ],
+    "image": {
+      "src": "/recovered-media/certificates/screenshot-2026-12-08-180730-6041b14c.png",
+      "alt": "IDEATHON 2026 Certificate of Participation awarded by Kongu Engineering College."
+    },
+    "file": {
+      "url": "/recovered-media/certificates/ideathon-9caeeb9f.pdf",
+      "kind": "pdf"
+    },
+    "displayOrder": 3,
+    "published": true,
+    "refresh": true
+  },
+  {
+    "id": "aspen-hysys-30-hours-training",
+    "slug": "aspen-hysys-30-hours-training",
+    "title": "Aspen HYSYS – 30 Hours Training Programme",
+    "issuer": "Kongu Engineering College",
+    "category": "Industrial Training Certificates",
+    "issueDate": "2026-09-29",
+    "duration": "30 Hours",
+    "description": "Completed a 30-hour Aspen HYSYS training programme at Kongu Engineering College from 12 August to 29 September 2026.",
+    "overview": "Successfully completed a 30-hour training programme on Aspen HYSYS at Kongu Engineering College, held from 12 August 2026 to 29 September 2026, gaining practical exposure to process simulation software used in Chemical Engineering.",
+    "topics": [
+      "Aspen HYSYS Fundamentals",
+      "Process Simulation",
+      "Chemical Process Modelling"
+    ],
+    "skills": [
+      "Process Simulation",
+      "Process Modelling",
+      "Chemical Engineering Software Skills"
+    ],
+    "image": {
+      "src": "/recovered-media/certificates/screenshot-2026-12-08-181124-a582fa8a.png",
+      "alt": "Aspen HYSYS 30 Hours Training Certificate from Kongu Engineering College."
+    },
+    "file": {
+      "url": "/recovered-media/certificates/aspen-hyses-f491cb26.pdf",
+      "kind": "pdf"
+    },
+    "displayOrder": 4,
+    "published": true,
+    "refresh": true
+  },
+  {
+    "id": "matlab-four-online-courses",
+    "slug": "matlab-four-online-courses",
+    "title": "MATLAB – 4 Online Courses Completion",
+    "issuer": "MathWorks Training Services",
+    "category": "Online Courses",
+    "issueDate": "2026-10-25",
+    "duration": "6.5 Hours",
+    "description": "Successfully completed four self-paced MATLAB online training courses offered by MathWorks Training Services, covering programming constructs, object-oriented programming, matrix manipulation, and data visualization.",
+    "overview": "Completed four online self-paced training courses offered by MathWorks Training Services with 100% completion in each course. The courses provided foundational knowledge of MATLAB programming, object-oriented programming, matrix operations, and data visualization using MATLAB plots.",
+    "topics": [
+      "Programming Constructs – 1.5 Hours",
+      "Object-Oriented Programming Onramp – 2 Hours",
+      "Make and Manipulate Matrices – 1.5 Hours",
+      "Explore Data with MATLAB Plots – 1.5 Hours"
+    ],
+    "skills": [
+      "MATLAB Programming",
+      "Object-Oriented Programming",
+      "Matrix Manipulation",
+      "Data Visualization",
+      "MATLAB Plotting"
+    ],
+    "image": {
+      "src": "/recovered-media/certificates/matlab-logo-498bd8fb.png",
+      "alt": "MATLAB logo"
+    },
+    "file": {
+      "url": "/recovered-media/certificates/ilovepdf-merged-115312d5.pdf",
+      "kind": "pdf"
+    },
+    "displayOrder": 5,
+    "published": true,
+    "refresh": true
+  },
+  {
+    "id": "ncsarcet-2026-paper-presentation",
+    "slug": "ncsarcet-2026-paper-presentation",
+    "title": "NCSARCET 2026 – Research Paper Presentation",
+    "issuer": "Dhanalakshmi Srinivasan College of Engineering (Autonomous), Coimbatore",
+    "category": "Seminar Certificates",
+    "issueDate": "2026-09-09",
+    "duration": "One-day National Conference",
+    "description": "Presented a research paper on the development and characterization of a biodegradable antioxidant hydrogel using water hyacinth cellulose and green tea polyphenols at NCSARCET 2026.",
+    "overview": "Presented a research paper titled \"Development and Characterization of a Biodegradable Antioxidant Hydrogel Using Water Hyacinth Cellulose and Green Tea Polyphenols\" at the National Conference on Smart Technologies, Artificial Intelligence, Robotics, Cybernetics and Emerging Technologies (NCSARCET 2026), held at Dhanalakshmi Srinivasan College of Engineering, Coimbatore, on 9 September 2026.",
+    "topics": [
+      "Biodegradable Antioxidant Hydrogel",
+      "Water Hyacinth Cellulose",
+      "Green Tea Polyphenols",
+      "Research and Development"
+    ],
+    "skills": [
+      "Research and Paper Presentation",
+      "Scientific Communication",
+      "Biomaterial Development",
+      "Technical Knowledge"
+    ],
+    "image": {
+      "src": "/recovered-media/certificates/screenshot-2026-12-08-181831-0ae98ad1.png",
+      "alt": "NCSARCET 2026 National Conference Research Paper Presentation Certificate awarded to Sripalavesh M."
+    },
+    "file": {
+      "url": "/recovered-media/certificates/national-conference-on-dsce-161a8c90.pdf",
+      "kind": "pdf"
+    },
+    "displayOrder": 6,
+    "published": true,
+    "refresh": true
+  },
+  {
+    "id": "industrial-automation-using-plc-workshop",
+    "slug": "industrial-automation-using-plc-workshop",
+    "title": "Industrial Automation Using PLC – Workshop",
+    "issuer": "IEEE Student Branch, IEEE Power and Energy Society, Kongu Engineering College, in association with Schneider Centre of Excellence",
+    "category": "Workshop Certificates",
+    "issueDate": "2026-09-19",
+    "duration": "One-day workshop",
+    "description": "Participated in a one-day workshop on Recent Trends in Industrial Automation Using PLC at Schneider Centre of Excellence, Kongu Engineering College.",
+    "overview": "Participated in a one-day workshop titled \"Recent Trends in Industrial Automation Using PLC\" conducted at the Schneider Centre of Excellence Lab on 19 September 2026, organized by the IEEE Student Branch and IEEE Power and Energy Society of Kongu Engineering College in association with Schneider Centre of Excellence.",
+    "topics": [
+      "Industrial Automation",
+      "Programmable Logic Controllers (PLC)",
+      "Recent Trends in Industrial Automation"
+    ],
+    "skills": [
+      "PLC Fundamentals",
+      "Industrial Automation Concepts",
+      "Understanding of Automation Systems"
+    ],
+    "image": {
+      "src": "/recovered-media/certificates/screenshot-2026-12-08-182135-e2153508.png",
+      "alt": "Certificate of Participation in Recent Trends in Industrial Automation Using PLC workshop at Kongu Engineering College."
+    },
+    "file": {
+      "url": "/recovered-media/certificates/workshop-resent-trends-in-industrial-aut-2b90b267.pdf",
+      "kind": "pdf"
+    },
+    "displayOrder": 7,
+    "published": true,
+    "refresh": true
+  }
+]

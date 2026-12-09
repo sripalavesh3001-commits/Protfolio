@@ -7,6 +7,59 @@
     "summary": "Basic familiarity with Aspen HYSYS for understanding chemical engineering process simulation and exploring process modelling concepts.",
     "description": "A process simulation software used in chemical engineering to model and understand industrial process systems. I have basic familiarity with Aspen HYSYS and am continuing to develop my knowledge of its applications.",
     "icon": "simulation",
-    "displayOrder": 1
+    "displayOrder": 1,
+    "image": {
+      "src": "/recovered-media/skills/aspen-hyses-logo-5b1d2036.jpg",
+      "alt": "Aspen HYSYS Logo"
+    },
+    "refresh": true
+  },
+  {
+    "id": "ms-excel",
+    "name": "MS Excel",
+    "category": "Technical Skills",
+    "level": "Intermediate Knowledge",
+    "summary": "Spreadsheet management, data organization and basic data analysis using Microsoft Excel.",
+    "description": "Knowledge of Microsoft Excel for organizing data, performing calculations, using formulas and functions, and creating charts.",
+    "icon": "data",
+    "image": {
+      "src": "/recovered-media/skills/ms-excel-logo-2fcb8b67.jpg",
+      "alt": "Microsoft Excel Logo"
+    },
+    "displayOrder": 2,
+    "published": true,
+    "refresh": true
+  },
+  {
+    "id": "python",
+    "name": "Python",
+    "category": "Technical Skills",
+    "level": "Basic Knowledge",
+    "summary": "Basic programming knowledge using Python for problem-solving and simple automation.",
+    "description": "Understanding of Python programming fundamentals, including variables, data types, conditional statements, loops and basic functions.",
+    "icon": "code",
+    "image": {
+      "src": "/recovered-media/skills/python-logo-0634b455.png",
+      "alt": "Python Programming Language Logo"
+    },
+    "displayOrder": 3,
+    "published": true,
+    "refresh": true
+  },
+  {
+    "id": "dwsim",
+    "name": "DWSIM",
+    "category": "Technical Skills",
+    "level": "Basic Knowledge",
+    "summary": "Basic knowledge of process simulation using DWSIM.",
+    "description": "Familiarity with DWSIM chemical process simulation software for creating process flowsheets, connecting equipment and understanding process simulations.",
+    "icon": "simulation",
+    "image": {
+      "src": "/recovered-media/skills/dwsim-logo-fba26f24.jpg",
+      "alt": "DWSIM Process Simulation Software Logo"
+    },
+    "displayOrder": 4,
+    "published": true,
+    "refresh": true
   }
 ]

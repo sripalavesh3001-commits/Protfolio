@@ -4,36 +4,65 @@
     "slug": "urea-manufacturing",
     "title": "Urea Manufacturing Process",
     "category": "Chemical Engineering",
-    "status": "sample",
+    "status": "preliminary",
     "thumbnail": {
-      "alt": "Stylised urea molecule illustration",
+      "image": "/recovered-media/projects/screenshot-2026-12-07-224355-9d9feb20.png",
+      "alt": "Urea manufacturing process flow diagram using Montecatini Solution Recycle Process",
       "visual": "urea"
     },
-    "overview": "Urea is one of the most widely used nitrogen fertilisers in the world, and it is produced industrially from ammonia and carbon dioxide at high pressure. This page explains the manufacturing route using the Montecatini Solution Recycle process as the reference, covering the main stages, reactions, equipment, and the basic material and energy balance ideas behind the process.",
+    "images": [
+      {
+        "src": "/recovered-media/projects/screenshot-2026-12-07-224355-9d9feb20.png",
+        "alt": "Urea manufacturing process flow diagram using Montecatini Solution Recycle Process",
+        "caption": "Montecatini Solution-Recycle Process – Urea Production"
+      },
+      {
+        "src": "/recovered-media/projects/urea-88718c1d.jpg",
+        "alt": "Prilled urea fertilizer product",
+        "caption": "Urea product"
+      }
+    ],
+    "overview": "This project focuses on the industrial manufacturing of urea using the Montecatini Solution Recycle Process. Urea is an important nitrogen-based fertilizer widely used in agriculture. It is manufactured by reacting ammonia (NH₃) with carbon dioxide (CO₂) under high-pressure and high-temperature conditions. The project covers raw material preparation, urea synthesis, carbamate decomposition, flash separation, solution concentration, vacuum evaporation, prilling, major equipment, chemical reactions, material and energy balances, and safety and environmental considerations.",
     "facts": [
       {
         "label": "Reference process",
-        "value": "Montecatini Solution Recycle"
+        "value": "Montecatini Solution Recycle Process"
       },
       {
         "label": "Raw materials",
         "value": "Ammonia and Carbon Dioxide"
       },
       {
-        "label": "Product",
-        "value": "Urea (prilled or granular)"
+        "label": "Main product",
+        "value": "Prilled urea"
+      },
+      {
+        "label": "Design capacity",
+        "value": "5000 kg/h of urea product"
+      },
+      {
+        "label": "Target product purity",
+        "value": "99%"
+      },
+      {
+        "label": "Reactor conversion",
+        "value": "90% (project design assumption)"
+      },
+      {
+        "label": "NH₃ : CO₂ feed ratio",
+        "value": "3 : 1 (design assumption, including recycle)"
       }
     ],
-    "notice": "Sample entry: this page is an explanatory draft. Detailed project content will be updated later. Operating values are typical literature ranges, not plant data.",
+    "notice": "This project is an academic process design study. Operating conditions and calculated values are based on the selected design assumptions and are not actual industrial plant operating data.",
     "displayOrder": 1,
     "sections": [
       {
-        "id": "problem",
+        "id": "problem-statement",
         "heading": "Problem Statement",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Growing food demand requires a steady supply of nitrogen fertiliser. Producing urea efficiently is challenging because the reaction is equilibrium-limited, so only part of the feed converts in a single pass. The reacting mixture is also highly corrosive, and the unreacted ammonia and carbon dioxide must be separated and returned to the reactor rather than wasted."
+            "text": "Urea is one of the most important nitrogen fertilizers used in agriculture. The increasing demand for fertilizers requires efficient and reliable manufacturing processes. Industrial urea production involves high-pressure chemical reactions between ammonia and carbon dioxide. However, reactant conversion is limited by chemical equilibrium, and unreacted materials must be recovered and recycled. The challenge is to design an efficient process that achieves the required production capacity and product purity while minimizing raw material losses, energy consumption, and environmental impact. This project studies the Montecatini Solution Recycle Process for producing 5000 kg/h of urea with a target purity of 99%."
           }
         ]
       },
@@ -44,50 +73,50 @@
           {
             "type": "list",
             "items": [
-              "Understand the chemistry and operating conditions of urea synthesis.",
-              "Describe the stages of the Montecatini Solution Recycle process and their purpose.",
-              "Identify the major equipment and its role in the plant.",
-              "Apply basic material balance and energy balance concepts to the process."
+              "To understand the industrial manufacturing process of urea.",
+              "To study the Montecatini Solution Recycle Process.",
+              "To understand the chemical reactions involved in urea synthesis.",
+              "To identify the major equipment used in the manufacturing plant.",
+              "To perform material balance calculations for a production capacity of 5000 kg/h.",
+              "To study the energy requirements of the process.",
+              "To understand the separation and recycling of unreacted ammonia and carbon dioxide.",
+              "To study process safety and environmental considerations."
             ]
           }
         ]
       },
       {
-        "id": "reactions",
+        "id": "chemical-reactions",
         "heading": "Chemical Reactions",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Urea is formed in two connected equilibrium reactions. Ammonia and carbon dioxide first combine to form ammonium carbamate, which then loses water to give urea. A small side reaction forms biuret, an unwanted impurity."
+            "text": "Urea is manufactured through two major reversible reactions. Initially, ammonia reacts with carbon dioxide to form ammonium carbamate. The ammonium carbamate subsequently dehydrates to form urea and water. A minor side reaction may occur at elevated temperatures, producing biuret as an unwanted impurity."
           },
           {
             "type": "equations",
             "items": [
               {
-                "label": "Carbamate formation",
-                "formula": "2NH₃ + CO₂ ⇌ NH₂COONH₄",
-                "note": "Fast and strongly exothermic; favoured by high pressure."
+                "label": "Ammonium carbamate formation",
+                "formula": "2NH₃ + CO₂ ⇌ NH₂COONH₄"
               },
               {
-                "label": "Dehydration to urea",
-                "formula": "NH₂COONH₄ ⇌ NH₂CONH₂ + H₂O",
-                "note": "Slower and mildly endothermic; this is the limiting step and is equilibrium-limited."
+                "label": "Urea formation",
+                "formula": "NH₂COONH₄ ⇌ NH₂CONH₂ + H₂O"
               },
               {
                 "label": "Overall reaction",
-                "formula": "2NH₃ + CO₂ ⇌ NH₂CONH₂ + H₂O",
-                "note": "Overall exothermic."
+                "formula": "2NH₃ + CO₂ ⇌ NH₂CONH₂ + H₂O"
               },
               {
-                "label": "Side reaction (biuret)",
-                "formula": "2NH₂CONH₂ → NH₂CONHCONH₂ + NH₃",
-                "note": "Undesirable; kept low by limiting residence time and temperature in the hot sections."
+                "label": "Biuret formation",
+                "formula": "2NH₂CONH₂ → NH₂CONHCONH₂ + NH₃"
               }
             ]
           },
           {
             "type": "paragraph",
-            "text": "Industrial synthesis typically operates at roughly 180–200 °C and about 140–250 bar, with ammonia fed in excess of the 2:1 stoichiometric ratio to push the equilibrium towards urea and to limit corrosion and biuret formation."
+            "text": "The synthesis reactions are carried out under high-pressure and high-temperature conditions. Ammonia is fed in excess of the stoichiometric requirement as a design choice; the effect on equilibrium and recovery should be evaluated. The project considers an NH₃:CO₂ molar feed ratio of 3:1, including recycle streams, as a design assumption."
           }
         ]
       },
@@ -97,81 +126,77 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "In a solution recycle process, unconverted ammonia and carbon dioxide are recovered in stages and returned to the reactor as an aqueous carbamate solution."
+            "text": "The Montecatini Solution Recycle Process involves urea synthesis followed by separation, concentration, and recovery of unreacted materials. Ammonia and carbon dioxide are fed to the synthesis autoclave along with recycled carbamate solution. The reactor product passes through flash evaporation and separation stages. The urea solution is concentrated using vacuum evaporation and converted into solid prills in a prilling tower. Recovered ammonia and carbon dioxide are recycled to the synthesis section."
           },
           {
             "type": "steps",
             "items": [
               {
-                "title": "Feed preparation and compression",
-                "text": "Carbon dioxide is compressed and liquid ammonia is pumped to the synthesis pressure."
+                "title": "Feed Preparation",
+                "text": "Ammonia and carbon dioxide are supplied, prepared, and brought to the required synthesis conditions."
               },
               {
-                "title": "Urea synthesis",
-                "text": "Ammonia, carbon dioxide, and recycled carbamate solution react in the high-pressure reactor to form a mixture of urea, water, carbamate, and excess ammonia."
+                "title": "Urea Synthesis Autoclave",
+                "text": "Ammonia and carbon dioxide react in the synthesis autoclave to form ammonium carbamate, which subsequently produces urea and water."
               },
               {
-                "title": "Carbamate decomposition",
-                "text": "The reactor effluent is let down in pressure stages and heated, so the carbamate decomposes back into ammonia and carbon dioxide gases."
+                "title": "Flash Evaporator",
+                "text": "The reactor outlet passes through a flash evaporator, where pressure reduction and heating help separate volatile components from the urea solution."
               },
               {
-                "title": "Absorption and recycle",
-                "text": "The released gases are absorbed in water or dilute solution, and the resulting carbamate solution is pumped back to the reactor."
+                "title": "Flash Drum",
+                "text": "The mixture enters the flash drum for further separation of vapour and liquid phases. The urea solution is assumed to be approximately 80 wt% urea at this stage; this is a project design assumption."
               },
               {
-                "title": "Concentration",
-                "text": "The remaining urea solution is concentrated by vacuum evaporation to a molten urea of very high purity."
+                "title": "Recovery and Recycle",
+                "text": "Unreacted ammonia and carbon dioxide are recovered and returned to the synthesis section through the recycle system."
               },
               {
-                "title": "Finishing",
-                "text": "The melt is solidified into prills or granules, cooled, screened, and sent to storage."
+                "title": "Vacuum Evaporation",
+                "text": "The aqueous urea solution is concentrated under vacuum to obtain a concentrated urea melt with a target product purity of approximately 99%."
               },
               {
-                "title": "Process condensate treatment",
-                "text": "Water containing traces of ammonia and urea is treated so that these can be recovered before the water is reused or discharged."
+                "title": "Prilling Tower",
+                "text": "Molten urea is sprayed from the top of the prilling tower. The droplets cool and solidify into urea prills."
+              },
+              {
+                "title": "Final Product",
+                "text": "The urea prills are collected, cooled, and stored for further handling and packaging."
               }
             ]
           }
         ]
       },
       {
-        "id": "equipment",
+        "id": "major-equipment",
         "heading": "Major Equipment",
         "blocks": [
           {
             "type": "cards",
             "items": [
               {
-                "title": "CO₂ compressor and ammonia pump",
-                "text": "Raise the feeds to the high synthesis pressure."
+                "title": "Synthesis Autoclave",
+                "text": "High-pressure vessel where ammonia and carbon dioxide react to form urea."
               },
               {
-                "title": "Urea reactor",
-                "text": "High-pressure vessel, built with corrosion-resistant lining, where the synthesis reactions take place."
+                "title": "Heat Exchanger",
+                "text": "Transfers heat between process streams to support temperature control and heat recovery."
               },
               {
-                "title": "Decomposers (high and low pressure)",
-                "text": "Heated vessels where carbamate is broken down into ammonia and carbon dioxide."
+                "title": "Flash Evaporator",
+                "text": "Separates volatile components from the urea solution through pressure reduction and heating."
               },
               {
-                "title": "Absorbers and carbamate condensers",
-                "text": "Recover the released gases as carbamate solution and remove heat."
+                "title": "Flash Drum",
+                "text": "Separates vapour and liquid phases after flash evaporation."
               },
               {
-                "title": "Carbamate recycle pump",
-                "text": "Returns the recovered solution to the reactor."
+                "title": "Vacuum Evaporator",
+                "text": "Removes excess water under vacuum to concentrate the urea solution."
               },
               {
-                "title": "Vacuum evaporators",
-                "text": "Remove water to concentrate the urea solution into a melt."
-              },
-              {
-                "title": "Prilling tower or granulator",
-                "text": "Forms the final solid product from the melt."
-              },
-              {
-                "title": "Condensate treatment unit",
-                "text": "Recovers ammonia and urea from process water."
+                "title": "Prilling Tower",
+                "text": "Converts molten urea into solid prills through cooling and solidification."
               }
             ]
           }
@@ -183,42 +208,49 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "The overall stoichiometry gives the theoretical requirement of raw materials. Because the loop recycles unreacted feed, the plant overall approaches this limit, while real consumption is slightly higher because of losses and side reactions."
+            "text": "The material balance is based on a urea production capacity of 5000 kg/h. The target product purity is 99%, corresponding to 4950 kg/h of pure urea. A 90% single-pass reactor conversion is used as a project design assumption; overall conversion may be higher when recycle is included. The ammonia-to-carbon dioxide feed ratio is taken as 3:1 on a molar basis, including recycle streams. Calculations are used to estimate required feed rates, product flow rates, and recycle streams."
           },
           {
             "type": "table",
-            "caption": "Theoretical basis: 1000 kg of urea produced",
             "headers": [
               "Component",
-              "Mole ratio",
-              "Mass (kg)"
+              "Value"
             ],
             "rows": [
               [
-                "Ammonia (NH₃), consumed",
-                "2",
-                "≈ 567"
+                "Total urea product",
+                "5000 kg/h"
               ],
               [
-                "Carbon dioxide (CO₂), consumed",
-                "1",
-                "≈ 733"
+                "Pure urea",
+                "4950 kg/h"
               ],
               [
-                "Urea (CH₄N₂O), produced",
-                "1",
-                "1000"
+                "Product purity",
+                "99%"
               ],
               [
-                "Water (H₂O), produced",
-                "1",
-                "≈ 300"
+                "Urea molecular weight",
+                "60.06 kg/kmol"
+              ],
+              [
+                "Pure urea production",
+                "82.42 kmol/h"
+              ],
+              [
+                "Reactor conversion",
+                "90% (design assumption)"
+              ],
+              [
+                "NH₃ : CO₂ feed ratio",
+                "3 : 1"
               ]
-            ]
+            ],
+            "caption": "Project design basis and assumptions"
           },
           {
             "type": "paragraph",
-            "text": "Conversion per pass in the reactor is only partial (CO₂ conversion is commonly in the range of about 60–70%), so the recycle loop is central to the balance: unreacted material leaving the reactor must be recovered and returned for the plant to achieve a high overall yield."
+            "text": "The material balance includes the synthesis autoclave, flash evaporator, flash drum, vacuum evaporator, and recycle streams. Unreacted reactants are recovered and returned to the synthesis section to improve overall raw material utilization."
           }
         ]
       },
@@ -229,11 +261,13 @@
           {
             "type": "list",
             "items": [
-              "Carbamate formation releases a large amount of heat, which can be recovered, for example to generate low-pressure steam.",
-              "Urea formation by dehydration absorbs some heat, so the reactor needs a balanced heat input.",
-              "Decomposition of carbamate and evaporation of water require steam and make up much of the heating duty.",
-              "Compressing carbon dioxide and pumping ammonia and carbamate solution require significant mechanical power.",
-              "Heat integration between hot and cold streams reduces overall steam consumption."
+              "Ammonium carbamate formation releases heat due to its exothermic nature.",
+              "Heat exchangers transfer and recover process heat.",
+              "Flash evaporation requires heat to separate volatile components.",
+              "Vacuum evaporation requires thermal energy to remove water from the urea solution.",
+              "Pumps and compressors consume mechanical energy during fluid transportation and compression.",
+              "The prilling tower requires cooling to solidify molten urea into prills.",
+              "Proper heat integration helps improve overall energy efficiency."
             ]
           }
         ]
@@ -245,10 +279,29 @@
           {
             "type": "list",
             "items": [
-              "Nitrogen fertiliser for agriculture.",
-              "Raw material for urea-formaldehyde resins and other industrial chemicals.",
-              "Feed supplement for ruminant animals.",
-              "Diesel exhaust fluid used to reduce vehicle NOx emissions."
+              "Used as a nitrogen fertilizer in agriculture.",
+              "Used in the production of urea-formaldehyde resins.",
+              "Used in the manufacture of industrial chemicals.",
+              "Used as a nitrogen source in animal feed under controlled conditions.",
+              "Used in Diesel Exhaust Fluid (DEF) for reducing NOx emissions."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "safety-environment",
+        "heading": "Safety and Environmental Considerations",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Ammonia handling requires proper leak detection and ventilation.",
+              "High-pressure equipment requires regular inspection and maintenance.",
+              "Suitable corrosion-resistant materials should be used in process equipment.",
+              "Personal protective equipment must be used during plant operations.",
+              "Process condensate should be treated before reuse or discharge.",
+              "Ammonia emissions and wastewater must be controlled.",
+              "Energy and water consumption should be minimized through process optimization."
             ]
           }
         ]
@@ -259,47 +312,76 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "The Montecatini Solution Recycle process shows how a limited per-pass conversion can still lead to an efficient plant through staged decomposition and recycle of unreacted feed. Studying it brings together reaction equilibrium, heat integration, and material and energy balances, which are core ideas of process engineering."
+            "text": "The urea manufacturing project provides an understanding of the industrial production of urea using the Montecatini Solution Recycle Process. The study covers the major chemical reactions, process flow, equipment selection, material balance, and energy balance. The process demonstrates the importance of recovering and recycling unreacted materials to improve overall process efficiency. This project also provides practical knowledge of chemical engineering principles and their applications in fertilizer manufacturing industries."
           }
         ]
       }
-    ]
+    ],
+    "refresh": true
   },
   {
-    "id": "biothermo-strip",
-    "slug": "biothermo-strip",
-    "title": "BioThermo Strip — Biodegradable Thermochromic Cold-Chain Indicator",
-    "category": "Chemical Engineering / Sustainable Innovation",
+    "id": "biothermo-strip-cold-chain-monitoring",
+    "slug": "biothermo-strip-cold-chain-monitoring",
+    "title": "BioThermo Strip: A Biodegradable Thermochromic Indicator for Cold Chain Monitoring",
+    "category": "Chemical Engineering",
     "status": "sample",
     "thumbnail": {
-      "alt": "Colour-changing indicator strip illustration",
+      "image": "/recovered-media/projects/screenshot-2026-12-08-175545-fff969c5.png",
+      "alt": "Biodegradable thermochromic indicator strip for cold chain monitoring",
       "visual": "thermochromic"
     },
-    "overview": "The BioThermo Strip is a concept for a low-cost, biodegradable temperature indicator for cold-chain applications. It is intended to change colour when a product has been exposed to temperatures outside its safe range, giving a simple visual warning without electronics and without leaving persistent plastic waste.",
-    "facts": [
+    "images": [
       {
-        "label": "Stage",
-        "value": "Concept (sample entry)"
-      },
-      {
-        "label": "Focus",
-        "value": "Cold-chain temperature monitoring"
-      },
-      {
-        "label": "Theme",
-        "value": "Biodegradable materials"
+        "src": "/recovered-media/projects/screenshot-2026-12-08-175545-fff969c5.png",
+        "alt": "Biodegradable thermochromic indicator strip for cold chain monitoring",
+        "caption": "Temperature-sensitive biodegradable indicator film preparation"
       }
     ],
-    "notice": "Concept stage: materials and methods on this page are indicative candidates, not confirmed or tested choices. No experimental results are claimed. Content will be updated later.",
+    "overview": "BioThermo Strip is a biodegradable thermochromic indicator developed as a simple and eco-friendly solution for cold chain monitoring. It is designed to provide a visible warning when the temperature of temperature-sensitive products increases during transportation and storage. The proposed strip uses sodium alginate as the polymer matrix, glycerol as a plasticizer, calcium chloride as a crosslinking agent, and microencapsulated thermochromic pigment as the temperature-indicating material. The pigment changes colour with temperature, providing a visual indication without batteries or electronic devices. Potential applications include vaccine transportation, dairy products, seafood, meat products, and frozen food packaging.",
+    "facts": [
+      {
+        "label": "Project type",
+        "value": "Biodegradable Thermochromic Indicator"
+      },
+      {
+        "label": "Polymer matrix",
+        "value": "Sodium Alginate"
+      },
+      {
+        "label": "Plasticizer",
+        "value": "Glycerol"
+      },
+      {
+        "label": "Crosslinker",
+        "value": "Calcium Chloride (CaCl₂)"
+      },
+      {
+        "label": "Indicator material",
+        "value": "Microencapsulated Thermochromic Pigment"
+      },
+      {
+        "label": "Solvent",
+        "value": "Distilled Water"
+      },
+      {
+        "label": "Working principle",
+        "value": "Temperature-Induced Colour Change"
+      },
+      {
+        "label": "Main application",
+        "value": "Cold Chain Monitoring"
+      }
+    ],
+    "notice": "This project presents an academic prototype concept developed for Ideathon 2026. The proposed indicator uses thermochromic colour change for visual monitoring of temperature variations in cold-chain applications. Actual performance depends on the selected pigment activation temperature and prototype testing.",
     "displayOrder": 2,
     "sections": [
       {
-        "id": "problem",
+        "id": "problem-statement",
         "heading": "Problem Statement",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Vaccines, medicines, and perishable foods must be kept within a defined temperature range from production to the end user. A break in the cold chain is often invisible, and a product can look unchanged even after unsafe exposure. Electronic data loggers solve this but add cost and electronic waste, and many simple indicators rely on non-biodegradable plastics."
+            "text": "Vaccines, pharmaceutical products, and perishable food materials require controlled temperature conditions during storage and transportation. Temperature variations may go unnoticed, resulting in food spoilage and reduced vaccine effectiveness. Conventional electronic temperature monitoring systems may require batteries, electronic components, and digital readings. A simple, low-cost, and easily visible temperature indicator can provide an immediate warning when conditions change."
           }
         ]
       },
@@ -310,10 +392,87 @@
           {
             "type": "list",
             "items": [
-              "Define a simple, visible colour change that signals a temperature excursion.",
-              "Build the indicator from biodegradable and low-toxicity materials.",
-              "Keep the design low-cost and easy to attach to packaging.",
-              "Reduce waste compared with conventional plastic or electronic indicators."
+              "To develop a biodegradable thermochromic indicator strip for cold chain monitoring.",
+              "To study sodium alginate as a biodegradable polymer matrix.",
+              "To incorporate thermochromic pigment for temperature-based colour indication.",
+              "To improve film flexibility using glycerol.",
+              "To improve film stability using calcium chloride crosslinking.",
+              "To provide a visual warning without batteries or electronic devices.",
+              "To explore applications in food and pharmaceutical transportation."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "materials-selection",
+        "heading": "Materials Selection",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Sodium alginate is selected as the main polymer matrix for film formation. Glycerol is added as a plasticizer to improve flexibility, while calcium chloride acts as a crosslinking agent to improve film strength and stability. Microencapsulated thermochromic pigment provides the colour change. Distilled water is used as the solvent for polymer dissolution."
+          },
+          {
+            "type": "cards",
+            "items": [
+              {
+                "title": "Sodium alginate",
+                "text": "Biodegradable polymer and film formation."
+              },
+              {
+                "title": "Glycerol",
+                "text": "Improves film flexibility."
+              },
+              {
+                "title": "Calcium chloride (CaCl₂)",
+                "text": "Crosslinking and improved film stability."
+              },
+              {
+                "title": "Thermochromic pigment",
+                "text": "Temperature indication through colour change."
+              },
+              {
+                "title": "Distilled water",
+                "text": "Solvent for polymer dissolution."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "methodology",
+        "heading": "Methodology",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The preparation involves material selection, polymer matrix preparation, pigment integration, and indicator film formation. Sodium alginate is dissolved in distilled water; glycerol is added to improve flexibility; microencapsulated thermochromic pigment is incorporated; and calcium chloride is added for crosslinking. The mixture is cast into a mould and dried to obtain a thin indicator film."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Material Selection",
+                "text": "Select sodium alginate, glycerol, calcium chloride, microencapsulated thermochromic pigment, and distilled water."
+              },
+              {
+                "title": "Polymer Matrix Preparation",
+                "text": "Dissolve sodium alginate in distilled water and add glycerol to improve flexibility."
+              },
+              {
+                "title": "Thermochromic Pigment Integration",
+                "text": "Mix microencapsulated thermochromic pigment into the polymer solution."
+              },
+              {
+                "title": "Crosslinking",
+                "text": "Add calcium chloride to improve the strength and stability of the polymer film."
+              },
+              {
+                "title": "Indicator Film Formation",
+                "text": "Pour the prepared mixture into a suitable mould and cast it into a thin film."
+              },
+              {
+                "title": "Drying",
+                "text": "Dry the cast film to obtain the biodegradable thermochromic indicator strip."
+              }
             ]
           }
         ]
@@ -324,69 +483,71 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Thermochromic materials change colour in response to temperature. In the proposed indicator, a thermochromic component is held in a biodegradable matrix and is designed to change colour at a chosen threshold temperature. For monitoring purposes, a change that stays visible after the temperature returns to normal is preferred, so that an earlier excursion cannot go unnoticed."
+            "text": "The strip works through the thermochromic property of its pigment. When the surrounding temperature reaches the pigment’s activation range, the pigment undergoes a visible colour change. This provides a visual warning without batteries, electronic sensors, or digital displays. The final colour transition and activation temperature depend on the selected pigment; colour examples are illustrative."
           },
-          {
-            "type": "note",
-            "text": "Whether the final design uses a reversible or irreversible colour change, and which threshold it targets, is yet to be decided."
-          }
-        ]
-      },
-      {
-        "id": "materials",
-        "heading": "Materials (Candidates)",
-        "blocks": [
-          {
-            "type": "cards",
-            "items": [
-              {
-                "title": "Biodegradable polymer matrix",
-                "text": "A film-forming biopolymer, such as a cellulose-, starch-, or chitosan-based material, to hold the indicator."
-              },
-              {
-                "title": "Thermochromic component",
-                "text": "A colour-changing system selected for a safe, low-toxicity profile and a suitable threshold temperature."
-              },
-              {
-                "title": "Plasticiser or additive",
-                "text": "A food-safe additive, such as glycerol, can improve film flexibility if needed."
-              },
-              {
-                "title": "Backing or protective layer",
-                "text": "A paper-based or similar biodegradable layer to support the strip and protect the indicator."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "preparation",
-        "heading": "Preparation Concept",
-        "blocks": [
           {
             "type": "steps",
             "items": [
               {
-                "title": "Prepare the matrix solution",
-                "text": "Dissolve the chosen biopolymer in a suitable solvent, usually water-based."
+                "title": "Temperature Rise",
+                "text": "The product environment reaches a temperature that needs attention."
               },
               {
-                "title": "Add the thermochromic component",
-                "text": "Mix the colour-changing component uniformly into the solution."
+                "title": "Pigment Response",
+                "text": "The thermochromic pigment responds within its activation range."
               },
               {
-                "title": "Cast and dry",
-                "text": "Spread the mixture as a thin film and let it dry under controlled conditions."
+                "title": "Colour Change",
+                "text": "The pigment undergoes a visible colour change."
               },
               {
-                "title": "Cut into strips",
-                "text": "Cut the dried film into strips of a convenient size."
+                "title": "Visible Warning",
+                "text": "The changed strip gives a simple visual alert."
               },
               {
-                "title": "Calibrate",
-                "text": "Compare the colour change against a reference thermometer at different temperatures to confirm the threshold."
+                "title": "Temperature Excursion Identified",
+                "text": "The user can identify a possible temperature excursion."
               }
             ]
+          }
+        ]
+      },
+      {
+        "id": "innovation",
+        "heading": "Innovation and Uniqueness",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              "Existing solutions",
+              "Proposed solution"
+            ],
+            "rows": [
+              [
+                "Electronic temperature loggers",
+                "Colour-changing thermochromic indicator strip"
+              ],
+              [
+                "Battery or power required",
+                "Battery-free operation"
+              ],
+              [
+                "High cost",
+                "Low-cost polymer-based solution"
+              ],
+              [
+                "Digital reading required",
+                "Instant visual colour indication"
+              ],
+              [
+                "Limited consumer visibility",
+                "Easy-to-understand visual alert"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The proposed BioThermo Strip provides a simple alternative to conventional electronic temperature monitoring systems. Its biodegradable polymer matrix, battery-free operation, and visible colour indication make it a potential solution for sustainable cold-chain packaging."
           }
         ]
       },
@@ -397,36 +558,30 @@
           {
             "type": "list",
             "items": [
-              "Vaccine and pharmaceutical packaging.",
-              "Dairy, seafood, and frozen food shipments.",
-              "Transport of other temperature-sensitive biological products.",
-              "Retail and household checks that a product has stayed cold."
+              "Vaccine transportation and storage.",
+              "Dairy product transportation.",
+              "Seafood preservation and monitoring.",
+              "Meat product transportation.",
+              "Pharmaceutical logistics.",
+              "Frozen food packaging."
             ]
           }
         ]
       },
       {
-        "id": "sustainability",
-        "heading": "Sustainability",
+        "id": "environmental-benefits",
+        "heading": "Environmental Benefits",
         "blocks": [
           {
             "type": "list",
             "items": [
-              "Biodegradable materials reduce persistent plastic waste after use.",
-              "No battery or electronics, so there is no electronic waste.",
-              "Water-based preparation can avoid harsh solvents.",
-              "A low-cost indicator makes cold-chain checks accessible to small producers."
+              "Uses sodium alginate as a biodegradable polymer matrix.",
+              "Promotes eco-friendly indicator film development.",
+              "Avoids the need for batteries in the proposed indicator.",
+              "Provides a simple visual temperature warning.",
+              "Supports efforts to reduce food spoilage and vaccine quality loss.",
+              "Encourages sustainable and smart packaging solutions."
             ]
-          }
-        ]
-      },
-      {
-        "id": "outcomes",
-        "heading": "Expected Outcomes",
-        "blocks": [
-          {
-            "type": "paragraph",
-            "text": "If developed successfully, the strip would give a clear visual signal at a defined temperature, remain stable under normal storage, and break down after use. These are design goals for future work, not results that have been achieved."
           }
         ]
       },
@@ -436,11 +591,13 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "The BioThermo Strip combines thermochromic sensing with biodegradable materials to address a real need in cold-chain monitoring. Material selection, calibration, and testing are the next steps required to turn the concept into a working indicator."
+            "text": "BioThermo Strip presents a sustainable approach to cold-chain monitoring through a biodegradable thermochromic indicator film. By combining sodium alginate, glycerol, calcium chloride, and microencapsulated thermochromic pigment, the proposed system provides a visible indication of temperature variations. Its battery-free operation and simple colour-changing mechanism offer potential benefits for food and pharmaceutical transportation. This project demonstrates the application of chemical engineering principles in developing innovative and environmentally friendly monitoring solutions."
           }
         ]
       }
-    ]
+    ],
+    "refresh": true,
+    "previousSlug": "biothermo-strip"
   },
   {
     "id": "process-simulation",
