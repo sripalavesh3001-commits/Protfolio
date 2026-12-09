@@ -24,6 +24,22 @@ export async function bootstrapEmptyProductionDatabase() {
   if (!email || !password) return
 
   const existingAdmin = await prisma.adminUser.findUnique({ where: { email }, select: { id: true } })
+  if (process.env.PORTFOLIO_RESET_ADMIN_PASSWORD_ONCE === 'true' && existingAdmin) {
+    const resetMarker = 'portfolio-admin-password-reset-2026-12'
+    const completedReset = await prisma.siteSetting.findUnique({ where: { key: resetMarker }, select: { value: true } })
+    if (!completedReset) {
+      const passwordHash = await bcrypt.hash(password, 12)
+      await prisma.adminUser.update({ where: { id: existingAdmin.id }, data: { passwordHash } })
+      await prisma.siteSetting.create({ data: { key: resetMarker, value: 'complete' } })
+      delete process.env.ADMIN_INITIAL_PASSWORD
+      console.log(`[bootstrap] Admin password reset once for ${email}.`)
+      return
+    }
+    console.log('[bootstrap] One-time admin password reset already applied; skipping.')
+    delete process.env.ADMIN_INITIAL_PASSWORD
+    return
+  }
+
   if (existingAdmin) {
     console.log('[bootstrap] Admin account already exists; skipping account creation.')
     return
