@@ -7,6 +7,7 @@ import VisitTracker from './components/VisitTracker'
 import ExitFeedbackModal from './components/feedback/ExitFeedbackModal'
 import HomePage from './pages/HomePage'
 import { setEnabled as setExitGuardEnabled } from './lib/exitGuard'
+import { PageSkeleton } from './components/AsyncState'
 
 // Home loads immediately; every other page (and the admin app) is split into its own chunk.
 const ProjectPage = lazy(() => import('./pages/ProjectPage'))
@@ -41,7 +42,7 @@ function RouteMeta() {
   return null
 }
 
-const Fallback = () => <div role="status" className="grid min-h-[60vh] place-items-center text-sm text-soft">Loading…</div>
+const Fallback = () => <PageSkeleton />
 
 export default function App() {
   const { pathname } = useLocation()
